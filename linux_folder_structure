@@ -1,0 +1,70 @@
+Meaning of root@ubuntu-dev:/#
+
+root = user 
+root user comes with the administrative privileges
+
+Hostname = ubuntu-dev
+
+: = separator
+
+/ = Parent location
+
+Generalizing above concept:
+user@hostname:path$
+
+ubuntu@ip-172-13-4-6:~$
+
+user = ubuntu
+hostname = ip-172-13-4-6  
+path = ~ = /home/ubuntu
+
+~ is the home directory for any user. 
+If a person has logged in Linux machine as rayeez, His home directory will be 
+~ = /home/rayeez
+
+
+ls -ltr = This command will list out the files and folders
+mkdir = This command will create a new directory
+
+But how Linux knows "ls -ltr" is to list the files and folders, "mkdir" is to create a new directory
+Because these packages are already installed in files and folders at "/" location. 
+
+Linux files and folders structure:
+/sbin(/usr/sbin) = system binary = It consists of administrative commands. Only administrators have access to commands in /sbin folder
+
+/lib(/usr/lib) = libraries = These libraries are used by the Linux kernel. User will not use these libraries.
+
+/boot = It consists of commands which the Linux machine uses while starting or restarting the machine
+
+/bin(/usr/bin) = User binaries = These are not the administrative commands. Any user can have access to commands in /bin folder
+Note: Binaries consists of Administrative and non - Administrative commands. Linux has segregated administrative commands in /sbin  and Non-Administrative commands in /bin folders. If there was no such segregation of these commands , then everyone has got access to administrative commands also and malicious users may hacked the system as well. 
+
+/srv = For storing configurations files and other important files related to web servers. 
+
+/opt = This folder is used to save files related to third party tools, third party dependencies etc. 
+ex: Under /opt , mkdir custom-tool, cd custom-tool, new create and install files related to third party tool
+
+Why 3rd party dependencies are kept in /home/ubuntu i.e ~ directory?
+Because home directory(~) are user specific. If its /home/rayeez , only rayeez user has access to files and folders in this location. For user abhi, it do not have access to files and folders at /home/rayeez location.
+
+/mnt = mount = This folder is used by Administrators to mount new volumes(New disk) on the Linux machine
+
+/var = This folder is used for storing mostly logfiles and libraries related to 3rd parties. Logfiles related to web servers such as httpd, nginx are stored in this location. 
+
+/home = user directories are created under this folder. 
+Ex: for user rayeez, directory created is /home/rayeez. So now whatever files are created under /home/rayeez are private to user rayeez.
+
+/data = This folder is used to store data related to organization, team, project etc
+
+/proc, /dev, /sys, /tmp = These folders are used to store temporary files such as logfiles generated after running a script. 
+
+/root = home directory for Root user only
+
+/run = This folder stores the run time data of the processes
+
+/etc = This folder is used to store system configuration files. Its similar to settings in mobile phone, settings in Laptop
+
+ Note: Whatever the command that we run on the Linux machine, that command has to be inside any path on the Linux machine. 
+Ex: ls is under /usr/bin/
+    useradd is under /usr/sbin/
+

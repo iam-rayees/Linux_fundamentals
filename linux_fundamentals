@@ -1,0 +1,48 @@
+A)Why Operating system?
+User wants to interact with hardware to create files, folders and check storage, CPU etc
+
+Software application when deployed over virtual machine, they require CPU, memory ,RAM etc for functioning.  
+Ex: Python hello world code . Programmer has not mentioned any CPU, memory specifications while writing python code. Hence application cannot be allocated with CPU, memory directly.
+
+Users and applications unable to interact with hardware components(CPU, Storage, RAM, Memory) directly. It atleast require GUI or CLI to interact with the hardware. 
+
+Operating system helps users and software applications to interact with the hardware. 
+
+Operating system is a software program that will acts as a intermediate layer between application and hardware. It performs Memory management, Device management, disk management and network management on the hardware. 
+
+So now software applications will interact with operating system, Operating system will allocate memory, CPU and other required hardware resources to the application. 
+
+Users still are unable to interact with operating system directly. Hence Operating systems came with GUI or CLI which allows users to interact with operating systems which then interacts with hardware.
+Ex: Linux - CLI rich
+    Windows - GUI rich
+
+1960's - Unix (First Operating System) - Opensource
+1970's - Minix - Licensed
+1980's - Windows (Rich GUI) - Licensed
+1990's - Linux kernel (Competitor to windows)
+
+When compared Linux with Windows, 90% of production workloads are on the Linux Operating system.
+Reasons:
+1)Linux is Opensource, backed by a community of developers
+2)Linux is free
+3)Super secure when compared to other OS
+
+B)Structure of Linux Operating system:
+Main component of Linux OS is Linux kernel
+Interaction with hardware such as process management, memory management, network management, Device management is done through Linux kernel.
+
+On top of Linux kernel, It has System utilities(Basic Linux commands).
+ 
+On top of System utilities, it has system Libraries
+
+On top of system Libraries, It has GUI or CLI
+
+These four layers forms the Linux operating system. 
+
+C)Linux distributions
+Linux is free and opensource. So anyone can download its code and remove features, add their features, enhance commands and can shipped as a product. That's how companies like canonical saw an opportunity and developed ubuntu. Similarly there are other Linux distributions as Redhat, Alpine, Fedora, Debian etc
+
+
+
+
+
